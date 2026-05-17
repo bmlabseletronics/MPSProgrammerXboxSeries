@@ -91,12 +91,15 @@ Na maioria das distribuicoes o RP2040 aparece como `/dev/ttyACM0` ou `/dev/ttyAC
 
 1. Grave o firmware no RP2040.
 2. Ligue `GP0 -> SDA`, `GP1 -> SCL` e `GND -> GND`.
-3. Alimente a placa alvo com fonte de bancada ou pela alimentacao normal da placa.
-4. Abra o MPSProgrammer.
-5. Selecione a porta serial do RP2040.
-6. Clique em conectar/escanear.
-7. Confirme se o MP2855 e/ou MP2926 foram detectados nos enderecos esperados.
-8. Use as telas de input, monitor, registradores e programacao conforme a necessidade.
+3. Prepare a placa para programacao dos MPS:
+   - faca manualmente os enables necessarios: `1P1_ACTIVE_ENABLE` e enables dos grupos `A`, `B` e `C`;
+   - remova os resistores `R468` e `R470` de `0 ohm` para impedir a atuacao do chipset/KIK na linha I2C durante a programacao.
+4. Alimente a placa alvo com fonte de bancada ou pela alimentacao normal da placa.
+5. Abra o MPSProgrammer.
+6. Selecione a porta serial do RP2040.
+7. Clique em conectar/escanear.
+8. Confirme se o MP2855 e/ou MP2926 foram detectados nos enderecos esperados.
+9. Use as telas de input, monitor, registradores e programacao conforme a necessidade.
 
 ## Perfis de programacao
 
