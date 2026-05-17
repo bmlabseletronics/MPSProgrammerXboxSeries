@@ -1,0 +1,2159 @@
+{
+  "format": "pico-mps-pmbus-profile-v1",
+  "generatedAt": "2026-05-15T15:56:21.756842+00:00",
+  "source": "tools/parametros mps/mp2926 series S.xlsx",
+  "device": "MP2926",
+  "board": "Xbox Series S",
+  "address7": "0x23",
+  "pages": [
+    0,
+    1,
+    2
+  ],
+  "commands": [
+    {
+      "page": 0,
+      "command": "0x01",
+      "name": "OPERATION_R1",
+      "bytes": 1,
+      "value": "0x00",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x01",
+      "name": "OPERATION_R2",
+      "bytes": 1,
+      "value": "0x00",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x01",
+      "name": "OPERATION_R3",
+      "bytes": 1,
+      "value": "0x00",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x10",
+      "name": "WRITE_PROTECT",
+      "bytes": 1,
+      "value": "0x00",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x20",
+      "name": "VOUT_MODE",
+      "bytes": 1,
+      "value": "0x40",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x21",
+      "name": "VOUT_COMMAND_R1",
+      "bytes": 2,
+      "value": "0x0088",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x21",
+      "name": "VOUT_COMMAND_R2",
+      "bytes": 2,
+      "value": "0x00D8",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x21",
+      "name": "VOUT_COMMAND_R3",
+      "bytes": 2,
+      "value": "0x0080",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x22",
+      "name": "VOUT_TRIM_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x22",
+      "name": "VOUT_TRIM_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x22",
+      "name": "VOUT_TRIM_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x23",
+      "name": "MFR_SD_VID_SET",
+      "bytes": 2,
+      "value": "0x1838",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x24",
+      "name": "VOUT_MAX_R1",
+      "bytes": 2,
+      "value": "0x00C8",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x24",
+      "name": "VOUT_MAX_R2",
+      "bytes": 2,
+      "value": "0x00F0",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x24",
+      "name": "VOUT_MAX_R3",
+      "bytes": 2,
+      "value": "0x00C8",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x25",
+      "name": "VOUT_MARGIN_HIGH_R1",
+      "bytes": 2,
+      "value": "0x03E8",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x25",
+      "name": "VOUT_MARGIN_HIGH_R2",
+      "bytes": 2,
+      "value": "0x03E8",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x25",
+      "name": "VOUT_MARGIN_HIGH_R3",
+      "bytes": 2,
+      "value": "0x03E8",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x26",
+      "name": "VOUT_MARGIN_LOW_R1",
+      "bytes": 2,
+      "value": "0x2FA0",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x26",
+      "name": "VOUT_MARGIN_LOW_R2",
+      "bytes": 2,
+      "value": "0x2FA0",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x26",
+      "name": "VOUT_MARGIN_LOW_R3",
+      "bytes": 2,
+      "value": "0x2FA0",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x27",
+      "name": "VOUT_TRANSITION_RATE_R1",
+      "bytes": 2,
+      "value": "0x000A",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x27",
+      "name": "VOUT_TRANSITION_RATE_R2",
+      "bytes": 2,
+      "value": "0x000A",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x27",
+      "name": "VOUT_TRANSITION_RATE_R3",
+      "bytes": 2,
+      "value": "0x000A",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x28",
+      "name": "VOUT_DROOP_R1",
+      "bytes": 2,
+      "value": "0xF4CF",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x28",
+      "name": "VOUT_DROOP_R2",
+      "bytes": 2,
+      "value": "0x74C3",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x28",
+      "name": "VOUT_DROOP_R3",
+      "bytes": 2,
+      "value": "0xF4C3",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x29",
+      "name": "VOUT_SCALE_LOOP_R1",
+      "bytes": 2,
+      "value": "0x0220",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x29",
+      "name": "VOUT_SCALE_LOOP_R2",
+      "bytes": 2,
+      "value": "0x0220",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x29",
+      "name": "VOUT_SCALE_LOOP_R3",
+      "bytes": 2,
+      "value": "0x0220",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x2A",
+      "name": "MFR_SETTLE_CTRL_R1",
+      "bytes": 2,
+      "value": "0x0800",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x2A",
+      "name": "MFR_SETTLE_CTRL_R2",
+      "bytes": 2,
+      "value": "0x0800",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x2A",
+      "name": "MFR_SETTLE_CTRL_R3",
+      "bytes": 2,
+      "value": "0x0800",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x2B",
+      "name": "VOUT_MIN_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x2B",
+      "name": "VOUT_MIN_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x2B",
+      "name": "VOUT_MIN_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x2C",
+      "name": "MFR_TRIM_DCM_1P_2P_R1",
+      "bytes": 2,
+      "value": "0x294A",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x2C",
+      "name": "MFR_TRIM_DCM_1P_2P_R2",
+      "bytes": 2,
+      "value": "0x294A",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x2C",
+      "name": "MFR_TRIM_DCM_1P_2P_R3",
+      "bytes": 2,
+      "value": "0x294A",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x2D",
+      "name": "MFR_TRIM_3P_4P_5P_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x2D",
+      "name": "MFR_TRIM_3P_4P_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x2D",
+      "name": "MFR_PMB_SET",
+      "bytes": 2,
+      "value": "0x0C94",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x2E",
+      "name": "MFR_TRIM_6P_7P_8P_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x2E",
+      "name": "MFR_AVS_SET2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x2F",
+      "name": "MFR_BLANK_LV1_R1",
+      "bytes": 2,
+      "value": "0x028A",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x2F",
+      "name": "MFR_BLANK_LV1_R2",
+      "bytes": 2,
+      "value": "0x028A",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x2F",
+      "name": "MFR_CP_SET",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x30",
+      "name": "MFR_BLANK_LV2_R1",
+      "bytes": 2,
+      "value": "0x028A",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x30",
+      "name": "MFR_PMBUS_TIMEOUT2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x31",
+      "name": "MFR_BLANK_TIME1_R1",
+      "bytes": 2,
+      "value": "0x028A",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x31",
+      "name": "MFR_BLANK_TIME1_R2",
+      "bytes": 2,
+      "value": "0x028A",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x31",
+      "name": "MFR_BLANK_TIME1_R3",
+      "bytes": 2,
+      "value": "0x028A",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x32",
+      "name": "MFR_PRT_CONFIG",
+      "bytes": 2,
+      "value": "0x02B8",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x32",
+      "name": "MFR_VIN_SCALE_LOOP",
+      "bytes": 2,
+      "value": "0x0050",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x32",
+      "name": "MFR_PI_LOOP",
+      "bytes": 2,
+      "value": "0x1110",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x33",
+      "name": "FREQUENCY_SWITCH_R1",
+      "bytes": 2,
+      "value": "0x0046",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x33",
+      "name": "FREQUENCY_SWITCH_R2",
+      "bytes": 2,
+      "value": "0x0046",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x33",
+      "name": "FREQUENCY_SWITCH_R3",
+      "bytes": 2,
+      "value": "0x0046",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x34",
+      "name": "MFR_OSR_SET_R1",
+      "bytes": 2,
+      "value": "0x8F32",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x34",
+      "name": "MFR_OSR_SET_R2",
+      "bytes": 2,
+      "value": "0x0F32",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x34",
+      "name": "MFR_OSR_SET_R3",
+      "bytes": 2,
+      "value": "0x0F32",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x35",
+      "name": "VIN_ON",
+      "bytes": 2,
+      "value": "0x0140",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x35",
+      "name": "MFR_AVS_SET",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x36",
+      "name": "VIN_OFF",
+      "bytes": 2,
+      "value": "0x0100",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x36",
+      "name": "MFR_TSNS2_SET",
+      "bytes": 2,
+      "value": "0x5EA9",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x36",
+      "name": "MFR_WARNING_MASK",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x37",
+      "name": "MFR_SLOPE_SW_INI_R1",
+      "bytes": 2,
+      "value": "0x0070",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x37",
+      "name": "MFR_SLOPE_SW_INI_R2",
+      "bytes": 2,
+      "value": "0x0070",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x37",
+      "name": "MFR_SLOPE_SW_INI_R3",
+      "bytes": 2,
+      "value": "0x0070",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x38",
+      "name": "MFR_SLOPE_SR_DCM_R1",
+      "bytes": 2,
+      "value": "0x0004",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x38",
+      "name": "MFR_SLOPE_SR_DCM_R2",
+      "bytes": 2,
+      "value": "0x0004",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x38",
+      "name": "MFR_SLOPE_SR_DCM_R3",
+      "bytes": 2,
+      "value": "0x0004",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x39",
+      "name": "MFR_SLOPE_SR_1P_R1",
+      "bytes": 2,
+      "value": "0x0007",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x39",
+      "name": "MFR_SLOPE_SR_1P_R2",
+      "bytes": 2,
+      "value": "0x0007",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x39",
+      "name": "MFR_SLOPE_SR_1P_R3",
+      "bytes": 2,
+      "value": "0x0007",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x3A",
+      "name": "MFR_SLOPE_SR_2P_R1",
+      "bytes": 2,
+      "value": "0x000E",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x3A",
+      "name": "MFR_SLOPE_SR_2P_R2",
+      "bytes": 2,
+      "value": "0x000E",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x3A",
+      "name": "MFR_SLOPE_SR_2P_R3",
+      "bytes": 2,
+      "value": "0x000E",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x3B",
+      "name": "MFR_SLOPE_SR_3P_R1",
+      "bytes": 2,
+      "value": "0x001A",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x3B",
+      "name": "MFR_SLOPE_SR_3P_R2",
+      "bytes": 2,
+      "value": "0x00AE",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x3B",
+      "name": "SR_LIMIT_1mv",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x3C",
+      "name": "MFR_SLOPE_SR_4P_R1",
+      "bytes": 2,
+      "value": "0x0024",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x3C",
+      "name": "MFR_SLOPE_SR_4P_R2",
+      "bytes": 2,
+      "value": "0x00F0",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x3C",
+      "name": "MFR_TRIM_SEL",
+      "bytes": 2,
+      "value": "0x3210",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x3D",
+      "name": "MFR_SLOPE_SR_5P_R1",
+      "bytes": 2,
+      "value": "0x002F",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x3D",
+      "name": "MFR_SLOPE_SR_6P_R1",
+      "bytes": 2,
+      "value": "0x0031",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x3D",
+      "name": "MFR_TRIM_SEL_R3",
+      "bytes": 2,
+      "value": "0x0054",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x3E",
+      "name": "MFR_VRHOT_SET_R1",
+      "bytes": 2,
+      "value": "0x0378",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x3E",
+      "name": "MFR_VRHOT_SET_R2",
+      "bytes": 2,
+      "value": "0x0178",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x3E",
+      "name": "MFR_VRHOT_SET_R3",
+      "bytes": 2,
+      "value": "0x0178",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x3F",
+      "name": "MFR_IDRP_AC_SET_R1",
+      "bytes": 2,
+      "value": "0x0466",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x3F",
+      "name": "MFR_IDRP_AC_SET_R2",
+      "bytes": 2,
+      "value": "0x0466",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x3F",
+      "name": "MFR_IDRP_AC_SET_R3",
+      "bytes": 2,
+      "value": "0x0466",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x40",
+      "name": "VOUT_OV_FAULT_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x0196",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x40",
+      "name": "VOUT_OV_FAULT_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x01AA",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x40",
+      "name": "VOUT_OV_FAULT_LIMIT_R3",
+      "bytes": 2,
+      "value": "0x0196",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x41",
+      "name": "VOUT_OV_FAULT_RESPONSE_R1",
+      "bytes": 2,
+      "value": "0x0145",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x41",
+      "name": "VOUT_OV_FAULT_RESPONSE_R2",
+      "bytes": 2,
+      "value": "0x0145",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x41",
+      "name": "VOUT_OV_FAULT_RESPONSE_R3",
+      "bytes": 2,
+      "value": "0x0145",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x42",
+      "name": "VOUT_OV_WARN_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x00C8",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x42",
+      "name": "VOUT_OV_WARN_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x00F0",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x42",
+      "name": "VOUT_OV_WARN_LIMIT_R3",
+      "bytes": 2,
+      "value": "0x00C8",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x43",
+      "name": "VOUT_UV_WARN_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x0005",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x43",
+      "name": "VOUT_UV_WARN_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x0005",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x43",
+      "name": "VOUT_UV_WARN_LIMIT_R3",
+      "bytes": 2,
+      "value": "0x0005",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x44",
+      "name": "VOUT_UV_FAULT_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x44",
+      "name": "VOUT_UV_FAULT_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x44",
+      "name": "VOUT_UV_FAULT_LIMIT_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x45",
+      "name": "VOUT_UV_FAULT_RESPONSE_R1",
+      "bytes": 2,
+      "value": "0x0159",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x45",
+      "name": "VOUT_UV_FAULT_RESPONSE_R2",
+      "bytes": 2,
+      "value": "0x0159",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x45",
+      "name": "VOUT_UV_FAULT_RESPONSE_R3",
+      "bytes": 2,
+      "value": "0x0159",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x46",
+      "name": "IOUT_OC_FAULT_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x4730",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x46",
+      "name": "IOUT_OC_FAULT_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x5954",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x46",
+      "name": "IOUT_OC_FAULT_LIMIT_R3",
+      "bytes": 2,
+      "value": "0xB858",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x47",
+      "name": "IOUT_OC_FAULT_RESPONSE_R1",
+      "bytes": 2,
+      "value": "0x72FA",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x47",
+      "name": "IOUT_OC_FAULT_RESPONSE_R2",
+      "bytes": 2,
+      "value": "0x72FA",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x47",
+      "name": "IOUT_OC_FAULT_RESPONSE_R3",
+      "bytes": 2,
+      "value": "0x72FA",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x48",
+      "name": "IOUT_OC_SPIKE_RESPONSE_R1",
+      "bytes": 2,
+      "value": "0x019F",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x48",
+      "name": "IOUT_OC_SPIKE_RESPONSE_R2",
+      "bytes": 2,
+      "value": "0x019F",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x48",
+      "name": "IOUT_OC_SPIKE_RESPONSE_R3",
+      "bytes": 2,
+      "value": "0x019F",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x49",
+      "name": "MFR_OCP_PHASE_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x0040",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x49",
+      "name": "MFR_OCP_PHASE_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x0050",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x49",
+      "name": "MFR_OCP_PHASE_LIMIT_R3",
+      "bytes": 2,
+      "value": "0x0058",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x4A",
+      "name": "IOUT_OC_WARN_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x03EF",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x4A",
+      "name": "IOUT_OC_WARN_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x03EF",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x4A",
+      "name": "IOUT_OC_WARN_LIMIT_R3",
+      "bytes": 2,
+      "value": "0x03EF",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x4B",
+      "name": "MFR_APS_FS_1P_2P_R1",
+      "bytes": 2,
+      "value": "0x423B",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x4B",
+      "name": "MFR_APS_FS_1P_2P_R2",
+      "bytes": 2,
+      "value": "0x4238",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x4B",
+      "name": "MFR_APS_FS_1P_2P_R3",
+      "bytes": 2,
+      "value": "0x423B",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x4C",
+      "name": "MFR_APS_FS_3P_4P_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x4C",
+      "name": "MFR_APS_FS_3P_4P_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x4C",
+      "name": "MFR_APS_FS_5P_6P_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x4D",
+      "name": "MFR_APS_IIL_1P_2P_R1",
+      "bytes": 2,
+      "value": "0x1003",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x4D",
+      "name": "MFR_APS_IIL_1P_2P_R2",
+      "bytes": 2,
+      "value": "0x1003",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x4D",
+      "name": "MFR_APS_IIL_1P_2P_R3",
+      "bytes": 2,
+      "value": "0x1003",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x4E",
+      "name": "MFR_APS_IIL_3P_4P_R1",
+      "bytes": 2,
+      "value": "0x3232",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x4E",
+      "name": "MFR_APS_IIL_3P_4P_R2",
+      "bytes": 2,
+      "value": "0x3232",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x4E",
+      "name": "MFR_APS_IIL_5P_6P_R1",
+      "bytes": 2,
+      "value": "0x3232",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x4F",
+      "name": "OT_FAULT_LIMIT_R1",
+      "bytes": 2,
+      "value": "0x1E82",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x4F",
+      "name": "OT_FAULT_LIMIT_R2",
+      "bytes": 2,
+      "value": "0x0082",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x4F",
+      "name": "OT_FAULT_LIMIT_R3",
+      "bytes": 2,
+      "value": "0x0082",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x50",
+      "name": "MFR_CORE_OTP_SET",
+      "bytes": 2,
+      "value": "0x94FA",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x50",
+      "name": "MFR_EEPROM_WP",
+      "bytes": 2,
+      "value": "0x8500",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x50",
+      "name": "MFR_SMBALERT_MASK",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x51",
+      "name": "MFR_FS_DETECT_R1",
+      "bytes": 2,
+      "value": "0x0D2A",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x51",
+      "name": "MFR_FS_DETECT_R2",
+      "bytes": 2,
+      "value": "0x0D2A",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x51",
+      "name": "MFR_FS_DETECT_R3",
+      "bytes": 2,
+      "value": "0x0D2A",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x52",
+      "name": "MFR_APS_CTRL_R1",
+      "bytes": 2,
+      "value": "0x1E04",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x52",
+      "name": "MFR_APS_CTRL_R2",
+      "bytes": 2,
+      "value": "0x1E04",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x52",
+      "name": "MFR_APS_CTRL_R3",
+      "bytes": 2,
+      "value": "0x1E04",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x53",
+      "name": "MFR_APS_CTRL2_R1",
+      "bytes": 2,
+      "value": "0x04F4",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x53",
+      "name": "MFR_APS_CTRL2_R2",
+      "bytes": 2,
+      "value": "0x04F4",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x53",
+      "name": "MFR_APS_CTRL2_R3",
+      "bytes": 2,
+      "value": "0x04F4",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x54",
+      "name": "MFR_APS_CTRL3_R1",
+      "bytes": 2,
+      "value": "0x0706",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x54",
+      "name": "MFR_APS_CTRL3_R2",
+      "bytes": 2,
+      "value": "0x0706",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x54",
+      "name": "MFR_APS_CTRL3_R3",
+      "bytes": 2,
+      "value": "0x0706",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x55",
+      "name": "VIN_OV_FAULT_LIMIT",
+      "bytes": 2,
+      "value": "0x0200",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x55",
+      "name": "MFR_CUSTOMER_ID",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x55",
+      "name": "MFR_MTP_CTRL",
+      "bytes": 2,
+      "value": "0x1F47",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x56",
+      "name": "MFR_FSCB_LOOP_CTRL_R1",
+      "bytes": 2,
+      "value": "0xF5F5",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x56",
+      "name": "MFR_FSCB_LOOP_CTRL_R2",
+      "bytes": 2,
+      "value": "0xF5F5",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x56",
+      "name": "MFR_FSCB_LOOP_CTRL_R3",
+      "bytes": 2,
+      "value": "0xF5F5",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x57",
+      "name": "MFR_VOUT_LOOP_CTRL_R1",
+      "bytes": 2,
+      "value": "0x03E5",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x57",
+      "name": "MFR_VOUT_LOOP_CTRL_R2",
+      "bytes": 2,
+      "value": "0x03E5",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x57",
+      "name": "MFR_VOUT_LOOP_CTRL_R3",
+      "bytes": 2,
+      "value": "0x03E5",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x58",
+      "name": "JOUT_SHORT_PK_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x58",
+      "name": "JOUT_SHORT_PK_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x58",
+      "name": "JOUT_SHORT_PK_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x59",
+      "name": "JOUT_LONG_PK_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x59",
+      "name": "JOUT_LONG_PK_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x59",
+      "name": "JOUT_LONG_PK_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x5A",
+      "name": "MFR_SLOPE_CNT_1P_R1",
+      "bytes": 2,
+      "value": "0x0166",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x5A",
+      "name": "MFR_SLOPE_CNT_1P_R2",
+      "bytes": 2,
+      "value": "0x0166",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x5A",
+      "name": "MFR_SLOPE_CNT_1P_R3",
+      "bytes": 2,
+      "value": "0x0166",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x5B",
+      "name": "MFR_SLOPE_CNT_2P_3P_R1",
+      "bytes": 2,
+      "value": "0x00AD",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x5B",
+      "name": "MFR_SLOPE_CNT_2P_3P_R2",
+      "bytes": 2,
+      "value": "0x00AD",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x5B",
+      "name": "MFR_SLOPE_CNT_2P_R3",
+      "bytes": 2,
+      "value": "0x00AD",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x5C",
+      "name": "MFR_SLOPE_CNT_4P_5P_R1",
+      "bytes": 2,
+      "value": "0x3D50",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x5C",
+      "name": "MFR_SLOPE_CNT_4P_R2",
+      "bytes": 2,
+      "value": "0x0014",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x5D",
+      "name": "MFR_SLOPE_CNT_6P_7P_R1",
+      "bytes": 2,
+      "value": "0x353E",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x5E",
+      "name": "MFR_SLOPE_CNT_DCM_PLUS_R1",
+      "bytes": 2,
+      "value": "0x0227",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x5E",
+      "name": "MFR_SLOPE_CNT_DCM_PLUS_R2",
+      "bytes": 2,
+      "value": "0x0227",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x5E",
+      "name": "MFR_SLOPE_CNT_DCM_R3",
+      "bytes": 2,
+      "value": "0x0227",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x5F",
+      "name": "MFR_PG_DELAY_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x5F",
+      "name": "MFR_PG_DELAY_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x5F",
+      "name": "MFR_PG_DELAY_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x60",
+      "name": "TON_DELAY_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x60",
+      "name": "TON_DELAY_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x60",
+      "name": "TON_DELAY_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x61",
+      "name": "TON_RISE_R1",
+      "bytes": 2,
+      "value": "0x0001",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x61",
+      "name": "TON_RISE_R2",
+      "bytes": 2,
+      "value": "0x0001",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x61",
+      "name": "TON_RISE_R3",
+      "bytes": 2,
+      "value": "0x0001",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x62",
+      "name": "MFR_PWM_LIMIT1_R1",
+      "bytes": 2,
+      "value": "0x3510",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x62",
+      "name": "MFR_PWM_LIMIT1_R2",
+      "bytes": 2,
+      "value": "0x3510",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x62",
+      "name": "MFR_PWM_LIMIT1_R3",
+      "bytes": 2,
+      "value": "0x3510",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x63",
+      "name": "MFR_PWM_LIMIT2_R1",
+      "bytes": 2,
+      "value": "0x0007",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x63",
+      "name": "MFR_PWM_LIMIT2_R2",
+      "bytes": 2,
+      "value": "0x0007",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x63",
+      "name": "MFR_PWM_LIMIT2_R3",
+      "bytes": 2,
+      "value": "0x0007",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x64",
+      "name": "TOFF_DELAY_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x64",
+      "name": "TOFF_DELAY_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x64",
+      "name": "TOFF_DELAY_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x65",
+      "name": "TOFF_FALL_R1",
+      "bytes": 2,
+      "value": "0x0001",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x65",
+      "name": "TOFF_FALL_R2",
+      "bytes": 2,
+      "value": "0x0001",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x65",
+      "name": "TOFF_FALL_R3",
+      "bytes": 2,
+      "value": "0x0001",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x66",
+      "name": "GPIO_SEL_GROUP1",
+      "bytes": 2,
+      "value": "0x0007",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x66",
+      "name": "GPIO_SEL_GROUP3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x66",
+      "name": "GPIO_SEL_GROUP5",
+      "bytes": 2,
+      "value": "0x0321",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x67",
+      "name": "GPIO_SEL_GROUP2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x67",
+      "name": "GPIO_SEL_GROUP4",
+      "bytes": 2,
+      "value": "0x0054",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x67",
+      "name": "GPIO_SEL_GROUP6",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x68",
+      "name": "GPIO_MODE",
+      "bytes": 2,
+      "value": "0x7C00",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x68",
+      "name": "GPIO_ACTIVE",
+      "bytes": 2,
+      "value": "0x31C7",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x68",
+      "name": "MFR_EN_SEL",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x69",
+      "name": "MFR_TEMP_CAL_R1",
+      "bytes": 2,
+      "value": "0x500A",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x69",
+      "name": "MFR_TEMP_CAL_R2",
+      "bytes": 2,
+      "value": "0x500A",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x69",
+      "name": "MFR_TEMP_CAL_R3",
+      "bytes": 2,
+      "value": "0x500A",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x6A",
+      "name": "MFR_VOUT_CALC_R1",
+      "bytes": 2,
+      "value": "0x0040",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x6A",
+      "name": "MFR_VOUT_CALC_R2",
+      "bytes": 2,
+      "value": "0x0040",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x6A",
+      "name": "MFR_VOUT_CALC_R3",
+      "bytes": 2,
+      "value": "0x0040",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x6B",
+      "name": "MFR_IOUT_CALC_AVS_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x6B",
+      "name": "MFR_IOUT_CALC_AVS_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x6B",
+      "name": "MFR_IOUT_CALC_AVS_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x6C",
+      "name": "MFR_IOUT_CALC_GAIN_R1",
+      "bytes": 2,
+      "value": "0x0600",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x6C",
+      "name": "MFR_IOUT_CALC_GAIN_R2",
+      "bytes": 2,
+      "value": "0x0600",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x6C",
+      "name": "MFR_IOUT_CALC_GAIN_R3",
+      "bytes": 2,
+      "value": "0x0600",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x6D",
+      "name": "MFR_IOUT_CALC_OS_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x6D",
+      "name": "MFR_IOUT_CALC_OS_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x6D",
+      "name": "MFR_IOUT_CALC_OS_R3",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x6E",
+      "name": "MFR_IMON_SET_R1",
+      "bytes": 2,
+      "value": "0x7400",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x6E",
+      "name": "MFR_IMON_SET_R2",
+      "bytes": 2,
+      "value": "0x7400",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x6E",
+      "name": "MFR_IMON_SET_R3",
+      "bytes": 2,
+      "value": "0x7400",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x6F",
+      "name": "IOUT_MIN_ALERT_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x6F",
+      "name": "IOUT_MIN_ALERT_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x6F",
+      "name": "IOUT_MIN_ALERT_R3",
+      "bytes": 2,
+      "value": "0x0003",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x70",
+      "name": "MFR_PHASE_CFG",
+      "bytes": 2,
+      "value": "0x0111",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x70",
+      "name": "MFR_CONFIG_ID",
+      "bytes": 2,
+      "value": "0x1003",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x70",
+      "name": "MFR_PSI_SET",
+      "bytes": 2,
+      "value": "0x0421",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x71",
+      "name": "MFR_PVID01_R1",
+      "bytes": 2,
+      "value": "0x8888",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x71",
+      "name": "MFR_PVID01_R2",
+      "bytes": 2,
+      "value": "0xD8D8",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x71",
+      "name": "MFR_PVID01_R3",
+      "bytes": 2,
+      "value": "0x8070",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x72",
+      "name": "MFR_PVID23_R1",
+      "bytes": 2,
+      "value": "0x7878",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x72",
+      "name": "MFR_PVID23_R2",
+      "bytes": 2,
+      "value": "0xC8C8",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x72",
+      "name": "MFR_PVID23_R3",
+      "bytes": 2,
+      "value": "0x9890",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x73",
+      "name": "MFR_PVID45_R1",
+      "bytes": 2,
+      "value": "0x8888",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x73",
+      "name": "MFR_PVID45_R2",
+      "bytes": 2,
+      "value": "0xC8C8",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x73",
+      "name": "MFR_PVID45_R3",
+      "bytes": 2,
+      "value": "0xA8A0",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x74",
+      "name": "MFR_PVID67_R1",
+      "bytes": 2,
+      "value": "0x7070",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x74",
+      "name": "MFR_PVID67_R2",
+      "bytes": 2,
+      "value": "0xC8C8",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x74",
+      "name": "MFR_PVID67_R3",
+      "bytes": 2,
+      "value": "0xC0B0",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x75",
+      "name": "SAMPLE_INTERVAL_12PH_R1",
+      "bytes": 2,
+      "value": "0x0108",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x75",
+      "name": "SAMPLE_INTERVAL_12PH_R2",
+      "bytes": 2,
+      "value": "0x0108",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x75",
+      "name": "SAMPLE_INTERVAL_12PH_R3",
+      "bytes": 2,
+      "value": "0x0108",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x76",
+      "name": "SAMPLE_INTERVAL_34PH_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x76",
+      "name": "SAMPLE_INTERVAL_34PH_R2",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x76",
+      "name": "CRC_USER_LAST",
+      "bytes": 2,
+      "value": "0xFEBF",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x77",
+      "name": "MFR_ADDR_PMBUS",
+      "bytes": 2,
+      "value": "0x00A3",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0x77",
+      "name": "SAMPLE_INTERVAL_56PH_R1",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 2,
+      "command": "0x77",
+      "name": "CRC_TRIM_LAST",
+      "bytes": 2,
+      "value": "0x4641",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0x9F",
+      "name": "MFR_PRODUCT_ID",
+      "bytes": 2,
+      "value": "0x3236",
+      "access": "WR"
+    },
+    {
+      "page": 1,
+      "command": "0xC0",
+      "name": "RSV01",
+      "bytes": 2,
+      "value": "0x0000",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC1",
+      "name": "MFR_VR_CONFIG1",
+      "bytes": 2,
+      "value": "0x1BBD",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC2",
+      "name": "MFR_VR_CONFIG2",
+      "bytes": 2,
+      "value": "0x8007",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC3",
+      "name": "MFR_VR_CONFIG3",
+      "bytes": 2,
+      "value": "0x7437",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC4",
+      "name": "MFR_VR_CONFIG4",
+      "bytes": 2,
+      "value": "0x1F00",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC5",
+      "name": "MFR_VR_CONFIG5",
+      "bytes": 2,
+      "value": "0x0200",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC6",
+      "name": "MFR_VR_CONFIG6",
+      "bytes": 2,
+      "value": "0x24D5",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC7",
+      "name": "MFR_VR_CONFIG7",
+      "bytes": 2,
+      "value": "0x1692",
+      "access": "WR"
+    },
+    {
+      "page": 0,
+      "command": "0xC8",
+      "name": "MFR_TIMEOUT",
+      "bytes": 2,
+      "value": "0x50F2",
+      "access": "WR"
+    }
+  ]
+}
